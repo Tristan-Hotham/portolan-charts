@@ -1,5 +1,5 @@
 """Step 6: the paper. Fills code/paper_template.tex from data/results.json, adds tables, compiles with xelatex.
-Output: release/paper/Hotham_Portolan_Charts.pdf and .tex beside the f_*.png figures. The DOI stays as a 10.5281/zenodo.24044645 placeholder."""
+Output: release/paper/Hotham_Portolan_Charts.pdf and .tex beside the f_*.png figures. The DOI stays as a 10.5281/zenodo.24044644 placeholder."""
 import subprocess
 from common import *
 

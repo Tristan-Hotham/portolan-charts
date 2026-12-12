@@ -1,5 +1,5 @@
 """Step 8: blog post and meta (release/blog), Zenodo files and metadata (release/zenodo).
-10.5281/zenodo.24044645, https://doi.org/10.5281/zenodo.24044645 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
+10.5281/zenodo.24044644, https://doi.org/10.5281/zenodo.24044644 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
 import json as _json, shutil, zipfile, importlib.util
 from PIL import Image
 from common import *

@@ -3,7 +3,7 @@
 The two most famous early portolan charts, the Carta Pisana (about 1275) and the chart of the Catalan Atlas (1375), measured against the real coast: 349 harbours, headlands, river mouths and islands read by eye on the public domain scans, fitted to their true positions on three projections, with the famous tilt of about 11 degrees, the errors sea by sea, a distortion grid drawn over each chart, and a comparison with Ptolemy, al-Idrisi and the Hereford Mappa Mundi.
 
 Interactive page: https://maps.tristanhotham.com/portolan-charts/
-Paper: https://doi.org/10.5281/zenodo.24044645
+Paper: https://doi.org/10.5281/zenodo.24044644
 Blog post: https://blog.tristanhotham.com/2026/10/31/portolan-charts/
 Code and data: https://github.com/Tristan-Hotham/portolan-charts
 
@@ -74,7 +74,7 @@ python3 code/08_release.py      # blog post, Zenodo files
 
 ## Citation
 
-Hotham, T. (2026) How accurate were portolan charts? The Carta Pisana and the Catalan Atlas measured against the real coast. Zenodo. https://doi.org/10.5281/zenodo.24044645
+Hotham, T. (2026) How accurate were portolan charts? The Carta Pisana and the Catalan Atlas measured against the real coast. Zenodo. https://doi.org/10.5281/zenodo.24044644
 
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 

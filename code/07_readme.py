@@ -1,11 +1,11 @@
 """Step 7: README.md, LICENSE and the Reddit post text, from data/results.json.
-10.5281/zenodo.24044645 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
+10.5281/zenodo.24044644 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
 from common import *
 
 R = jload(f"{DATA}/results.json")
 C, T, F, A, X = R["counts"], R["transfer"], R["fit"], R["atlantic"], R["compare"]
 fp, fc = F["pisana"], F["catalan"]
-DOI, BLOG = "10.5281/zenodo.24044645", "https://blog.tristanhotham.com/2026/10/31/portolan-charts/"
+DOI, BLOG = "10.5281/zenodo.24044644", "https://blog.tristanhotham.com/2026/10/31/portolan-charts/"
 NSCAN = sum(1 for _ in open(f"{DATA}/readings_pisana_scan.csv", encoding="utf-8")) - 1
 assert R["places"]["catalan"]["worst"][0]["name"] == "Dunnet Head"
 assert fp["basins"]["Atlantic"]["global_median_km"] > 3 * fp["basins"]["W Med"]["global_median_km"]

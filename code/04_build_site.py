@@ -1,5 +1,5 @@
 """Step 4: index.html from code/page_template.html and data/results.json, with the facts written in words checked.
-10.5281/zenodo.24044645, https://doi.org/10.5281/zenodo.24044645 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
+10.5281/zenodo.24044644, https://doi.org/10.5281/zenodo.24044644 and https://blog.tristanhotham.com/2026/10/31/portolan-charts/ stay as placeholders for the publisher."""
 import re, time
 from common import *
 

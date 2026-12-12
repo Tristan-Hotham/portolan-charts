@@ -13,5 +13,5 @@ Sources: Carta Pisana (Bibliothèque nationale de France, GE B-1118) and Catalan
 Tools: Python (numpy, scipy, pandas, matplotlib, Pillow) for the fits, thin-plate spline grids and figures; MapLibre for the interactive page.
 
 Interactive version: https://maps.tristanhotham.com/portolan-charts/
-Paper: https://doi.org/10.5281/zenodo.24044645
+Paper: https://doi.org/10.5281/zenodo.24044644
 Blog post: https://blog.tristanhotham.com/2026/10/31/portolan-charts/
