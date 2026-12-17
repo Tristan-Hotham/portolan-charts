@@ -49,7 +49,7 @@ IDRISI_PAGE = "https://maps.tristanhotham.com/idrisi/"
 AI = ("I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped "
       "prepare the analysis code. I reviewed and checked all text and results.")
 BYLINE = "Dr Tristan Hotham · Independent researcher · 2026"
-PISANA_URL = "https://commons.wikimedia.org/wiki/File:Carte_Pisane.jpg"
+PISANA_URL = "https://commons.wikimedia.org/wiki/File:Carte_Pisane_Portolan.jpg"
 JOMARD_URL = "https://commons.wikimedia.org/wiki/Category:Carta_Pisana"
 CATALAN_URL = "https://commons.wikimedia.org/wiki/Category:Catalan_Atlas"
 PISANA_BNF = "https://gallica.bnf.fr/ark:/12148/btv1b52503226n"
