@@ -64,9 +64,9 @@ python3 code/08_release.py      # blog post, Zenodo files
 
 ## Sources and licences
 
-- Carta Pisana (about 1275), Bibliothèque nationale de France, Cartes et plans GE B-1118: scan on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carte_Pisane.jpg), public domain.
-- E. F. Jomard, Les monuments de la géographie (1842 to 1862): facsimile of the Carta Pisana on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Carta_Pisana), public domain; used only to read names.
-- Catalan Atlas (1375), Bibliothèque nationale de France, Espagnol 30: panel scans on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Catalan_Atlas), public domain.
+- Carta Pisana (about 1275), Bibliothèque nationale de France, Cartes et plans GE B-1118: scan on Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carte_Pisane_Portolan.jpg).
+- E. F. Jomard, Les monuments de la géographie (1842 to 1862): facsimile of the Carta Pisana on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Carta_Pisana), used only to read names.
+- Catalan Atlas (1375), Bibliothèque nationale de France, Espagnol 30: panel scans on Wikimedia Commons (https://commons.wikimedia.org/wiki/Category:Catalan_Atlas).
 - Natural Earth (public domain): coastlines, land and countries.
 - Comparisons: my studies of Ptolemy's Geography (https://maps.tristanhotham.com/ptolemy/), al-Idrisi's map (https://maps.tristanhotham.com/idrisi/) and the Hereford Mappa Mundi (https://maps.tristanhotham.com/mappa-mundi/).
 - Modern map: The Inked World (https://maps.tristanhotham.com/ink-map/), OpenStreetMap vector tiles by OpenFreeMap (ODbL), AWS Terrain Tiles. Fonts: MedievalSharp, IM Fell (SIL OFL).
@@ -79,3 +79,7 @@ Hotham, T. (2026) How accurate were portolan charts? The Carta Pisana and the Ca
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Source terms
+
+Source gallica.bnf.fr / Bibliothèque nationale de France. The original maps are in the public domain. The project uses reproductions via Wikimedia Commons. Keep the source credit and check the applicable file and provider terms before reusing scans, especially commercially. The display combines cropped parts of Catalan Atlas sheets 5 to 8. The Jomard facsimile helped identify names. [Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). [Carta Pisana scan](https://commons.wikimedia.org/wiki/File:Carte_Pisane_Portolan.jpg).
