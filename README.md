@@ -83,3 +83,5 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 ## Source terms
 
 Source gallica.bnf.fr / Bibliothèque nationale de France. The original maps are in the public domain. The project uses reproductions via Wikimedia Commons. Keep the source credit and check the applicable file and provider terms before reusing scans, especially commercially. The display combines cropped parts of Catalan Atlas sheets 5 to 8. The Jomard facsimile helped identify names. [Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). [Carta Pisana scan](https://commons.wikimedia.org/wiki/File:Carte_Pisane_Portolan.jpg).
+
+[File-specific terms and current download](REUSE.md)
