@@ -1,6 +1,6 @@
 # How accurate were portolan charts?
 
-The two most famous early portolan charts, the Carta Pisana (about 1275) and the chart of the Catalan Atlas (1375), measured against the real coast: 349 harbours, headlands, river mouths and islands read by eye on the public domain scans, fitted to their true positions on three projections, with the famous tilt of about 11 degrees, the errors sea by sea, a distortion grid drawn over each chart, and a comparison with Ptolemy, al-Idrisi and the Hereford Mappa Mundi.
+The two most famous early portolan charts, the Carta Pisana (about 1275) and the chart of the Catalan Atlas (1375), measured against the real coast: 349 harbours, headlands, river mouths and islands read by eye on the scans of public-domain charts, fitted to their true positions on three projections, with the famous tilt of about 11 degrees, the errors sea by sea, a distortion grid drawn over each chart, and a comparison with Ptolemy, al-Idrisi and the Hereford Mappa Mundi.
 
 Interactive page: https://maps.tristanhotham.com/portolan-charts/
 Paper: https://doi.org/10.5281/zenodo.24044644
@@ -85,3 +85,13 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 Source gallica.bnf.fr / Bibliothèque nationale de France. The original maps are in the public domain. The project uses reproductions via Wikimedia Commons. Keep the source credit and check the applicable file and provider terms before reusing scans, especially commercially. The display combines cropped parts of Catalan Atlas sheets 5 to 8. The Jomard facsimile helped identify names. [Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica). [Carta Pisana scan](https://commons.wikimedia.org/wiki/File:Carte_Pisane_Portolan.jpg).
 
 [File-specific terms and current download](REUSE.md)
+
+## Identifying the chart crops
+
+Source gallica.bnf.fr / Bibliothèque nationale de France. Gallica permits non-commercial reuse of its public-domain BnF reproductions with source acknowledgement. Check its conditions before commercial use. The study’s CC BY 4.0 grant covers the author’s own contributions, including measurements and original graphics. It does not grant rights over scans, image tiles or the reproduced portions of figures.
+
+The [scan register](https://github.com/Tristan-Hotham/portolan-charts/blob/main/SCAN_SOURCES.csv) identifies the Carta Pisana (GE B-1118) and the four Catalan Atlas panels (Espagnol 30, sheets 5–8). It links each Commons record, gives the comparison JPEG checksum and lists pixel coordinates from the top left. The Carta Pisana uses the full frame. The Catalan crops use half-resolution JPEGs, aligned at the top and joined west to east. The analytical correction for the overlap between sheets 6 and 7 is separate from the display. The Jomard facsimile was used to read names.
+
+The published top-zoom tiles were compared with the corresponding Commons scans using the offsets in [images.json](https://github.com/Tristan-Hotham/portolan-charts/blob/main/data/images.json). Samples begin one pixel inside each crop and step by 17 pixels horizontally and 19 vertically. Pearson correlations of mean RGB intensity were 0.981–0.996, falling below 0.46 with a 75-pixel horizontal shift. This identifies the image content with high confidence. The checksums identify the comparison copies, since the original intermediate JPEGs were unavailable for a byte comparison.
+
+[Gallica conditions](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica)
